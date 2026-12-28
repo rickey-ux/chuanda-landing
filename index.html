@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>穿搭智造所｜Style Studio</title>
 <meta name="claude:search" content="穿搭智造所 AI 智慧穿搭 App 的宣傳一頁式網站（Landing Page）：主標、日常／旅遊／購衣三種痛點、三大利益試玩、四大功能模組、三步驟使用方法、常見問題、立即體驗按鈕與搶先名單表單。訪客可以試玩天氣穿搭、旅遊行李規劃、購衣 CP 值模擬，並上傳全身照模擬 AI 試穿。Style Studio 風格：亞麻質感暖白底、奶茶棕重點色、Cormorant Garamond 標題與圓角卡片。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23A68B6A%22/%3E%3Cpath d=%22M16 9a2 2 0 1 1 2 2c-1 .5-2 1-2 2l9 6c.7.5.4 1.5-.5 1.5h-17c-.9 0-1.2-1-.5-1.5l9-6%22 fill=%22none%22 stroke=%22white%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <meta property="og:title" content="穿搭智造所｜穿搭不再煩惱，AI 幫你打造風格！">
 <meta property="og:description" content="日常、旅遊、購衣三種穿搭煩惱，一次交給 AI。免費註冊 Style Studio，建立你的數位衣櫃。">
 <meta property="og:image" content="https://rickey-ux.github.io/chuanda-landing/img/og.jpg">
@@ -498,12 +499,23 @@ footer{background:rgba(255,252,248,.92)}
 .plan .price small{font-family:var(--body);font-size:16px;color:var(--mute);font-weight:400}
 .plan p{color:var(--mute)}
 .plan .btn{justify-self:start;margin-top:8px}
+.plan .btn.ghost::after{content:"→"}
 .plan.vip{border:1.5px solid var(--pri);background:#fffcf8}
 .badge{position:absolute;top:18px;right:18px;background:var(--pri);color:#fff;font-size:12px;font-weight:600;letter-spacing:.12em;padding:3px 12px;border-radius:999px}
 .reg{text-align:center;justify-items:center;color:var(--ink)}
 .reg h3{font-size:22px}
 .qr{width:200px;height:200px;background:#fff;padding:10px;border:1px solid var(--line);border-radius:12px}
 @media(max-width:700px){.plans{grid-template-columns:1fr}}
+
+
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;margin-top:28px;align-items:start}
+.slogan{font-family:var(--disp);font-size:28px;font-weight:600;color:var(--pdark);margin-top:18px}
+.team{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 4px 20px rgba(44,40,37,.06)}
+.team ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.team li{display:flex;align-items:center;gap:12px;font-weight:500}
+.team li span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--plight);color:var(--pdark);font-weight:600}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+@media(max-width:1100px){nav a{padding:8px 8px}}
 
 @keyframes fade{from{opacity:0;transform:translateY(10px)}}
 .hero .tag{animation:fade .8s .1s both}
@@ -531,6 +543,7 @@ footer{background:rgba(255,252,248,.92)}
    <a href="#how">使用方法</a>
    <a href="#plans">方案</a>
    <a href="#faq">常見問題</a>
+   <a href="#about">關於我們</a>
    <a class="btn" href="https://style-studio-prw7.onrender.com/?utm_source=landing&utm_medium=website&utm_campaign=final_project">立即體驗</a>
   </nav>
  </div>
@@ -731,6 +744,23 @@ footer{background:rgba(255,252,248,.92)}
    </details>
    <details><summary>天氣資訊怎麼來的？</summary><p>依你所在地的天氣預報，參考氣溫、體感溫度與降雨機率，推薦合適的衣物。</p></details>
    <details><summary>上傳的全身照會拿來做什麼？</summary><p>只用來產生你的試穿效果，讓你在出門或下單前先看看穿起來的樣子。</p></details>
+  </div>
+ </div>
+</section>
+
+<section id="about" style="padding-top:0">
+ <div class="wrap">
+  <span class="eyebrow reveal">ABOUT US</span>
+  <h2 class="reveal">關於穿搭智造所</h2>
+  <div class="about reveal">
+   <div>
+    <p class="lead" style="margin-top:0">我們想做的不只是幫你穿得好看，也幫你穿得值得。穿搭智造所結合衣物管理、AI 穿搭建議與預算規劃，讓每件衣服都有出場的機會。</p>
+    <p class="slogan">你的風格，由你製造！</p>
+   </div>
+   <div class="team">
+    <p class="note" style="margin:0 0 10px">1151 行銷管理期末專題・第八組</p>
+    <ul><li><span aria-hidden="true">謝</span>謝宜庭</li><li><span aria-hidden="true">蔡</span>蔡瑜庭</li><li><span aria-hidden="true">劉</span>劉睿明</li></ul>
+   </div>
   </div>
  </div>
 </section>
