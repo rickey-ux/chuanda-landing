@@ -496,7 +496,7 @@ const screens={
   return `<div class="scr-top"><span>我的衣櫥</span><small style="color:var(--mute);font-weight:400">${list.length} 件</small></div>
   <div class="p-filter">${['全部','上衣','下身','外套','配件'].map(f=>`<button data-filter="${f}" aria-pressed="${f===filter}">${f}</button>`).join('')}</div>
   <div class="p-cards">${list.map(w=>`<div class="p-card" title="${w.n}">${draw(w.k,w.c)}</div>`).join('')}</div>
-  <button class="p-go" data-toast="已開啟相機（示範）：拍照後 AI 會自動分類">＋ 新增衣物</button>`},
+  <button class="p-go" data-toast="已開啟相機（示範）：拍照後選擇類別，就能加進衣櫃">＋ 新增衣物</button>`},
  ai:()=>{const l=looksAI[aiIdx];return `
   <div class="scr-top"><span>AI 穿搭推薦</span><button class="heart" style="position:static;color:var(--pri)" data-next aria-label="換一套">${ic('spark')}</button></div>
   <div class="p-filter"><button aria-pressed="true">今日 ${l.w}</button><button aria-pressed="false" data-next>${l.o}</button></div>
@@ -539,7 +539,7 @@ renderPhone();
 
 /* ---------- features ---------- */
 const feats=[
- {n:'智慧衣櫥管理',d:'輕鬆管理每一件衣服',l:[['cam','拍照新增衣物','拍一張就能把衣服加進數位衣櫥。'],['grid','AI 自動分類','自動辨識上衣、下身、外套與配件。'],['tag','衣物整理與標籤','依顏色、季節、材質加上標籤，找衣服更快。']]},
+ {n:'智慧衣櫥管理',d:'輕鬆管理每一件衣服',l:[['cam','拍照新增衣物','拍一張就能把衣服加進數位衣櫥。'],['grid','分類整理','依上衣、下身、外套與配件分類管理。'],['tag','衣物整理與標籤','依顏色、季節、材質加上標籤，找衣服更快。']]},
  {n:'AI 智慧穿搭',d:'一鍵獲得專屬搭配',l:[['sun','依天氣、場合推薦','結合當日天氣、體感溫度與行程給出建議。'],['heart','個人風格偏好設定','簡約、甜美、街頭⋯⋯推薦越用越懂你。'],['pic','多套搭配預覽','一次看好幾套，挑最順眼的那一套。']]},
  {n:'穿搭預算管家',d:'聰明消費，精準規劃',l:[['pie','設定月度預算','每月治裝費一目了然，快超支時提醒你。'],['chart','分析消費與 CP 值','算出每件衣服平均穿一次花多少錢。'],['bag','必買／可買建議','購物前先比對衣櫥，避免重複買到相似單品。']]},
  {n:'生活情境穿搭',d:'應對各種日常需求',l:[['shirt','一衣多穿挑戰','一件單品延伸出多種搭配，提高衣服使用率。'],['wash','洗衣穿搭模式','記錄清洗狀態，只推薦現在能穿的衣物。'],['suitcase','旅行穿搭規劃','依天數與行程打包最少件數的旅行穿搭包。']]}

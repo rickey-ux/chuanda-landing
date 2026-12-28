@@ -623,7 +623,7 @@ const screens={
   return `<div class="scr-top"><span>我的衣櫥</span><small style="color:var(--mute);font-weight:400">${list.length} 件</small></div>
   <div class="p-filter">${['全部','上衣','下身','外套','配件'].map(f=>`<button data-filter="${f}" aria-pressed="${f===filter}">${f}</button>`).join('')}</div>
   <div class="p-cards">${list.map(w=>`<div class="p-card" title="${w.n}">${draw(w.k,w.c)}</div>`).join('')}</div>
-  <button class="p-go" data-toast="已開啟相機（示範）：拍照後 AI 會自動分類">＋ 新增衣物</button>`},
+  <button class="p-go" data-toast="已開啟相機（示範）：拍照後選擇類別，就能加進衣櫃">＋ 新增衣物</button>`},
  ai:()=>{const l=looksAI[aiIdx];return `
   <div class="scr-top"><span>AI 穿搭推薦</span><button class="heart" style="position:static;color:var(--pri)" data-next aria-label="換一套">${ic('spark')}</button></div>
   <div class="p-filter"><button aria-pressed="true">今日 ${l.w}</button><button aria-pressed="false" data-next>${l.o}</button></div>
@@ -671,7 +671,7 @@ $('btabs').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(
 $('btabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=btabs.findIndex(b=>b.getAttribute('aria-selected')==='true');const n=btabs[(i+(e.key==='ArrowRight'?1:btabs.length-1))%btabs.length];showB(n.dataset.b);n.focus()});
 document.querySelectorAll('.pains div').forEach((d,i)=>{d.style.cursor='pointer';d.addEventListener('click',()=>{showB(['daily','trip','buy'][i]);$('features').scrollIntoView()})});
 const feats=[
- {n:'智慧衣櫥管理',d:'輕鬆管理每一件衣服',l:[['cam','拍照新增衣物','拍一張就能把衣服加進數位衣櫥。'],['grid','AI 自動分類','自動辨識上衣、下身、外套與配件。'],['tag','衣物整理與標籤','依顏色、季節、材質加上標籤，找衣服更快。']]},
+ {n:'智慧衣櫥管理',d:'輕鬆管理每一件衣服',l:[['cam','拍照新增衣物','拍一張就能把衣服加進數位衣櫥。'],['grid','分類整理','依上衣、下身、外套與配件分類管理。'],['tag','衣物整理與標籤','依顏色、季節、材質加上標籤，找衣服更快。']]},
  {n:'AI 智慧穿搭',d:'一鍵獲得專屬搭配',l:[['sun','天氣智慧穿搭','依當地氣溫、體感溫度與降雨機率推薦衣物。'],['heart','個人風格偏好','簡約、甜美、街頭，推薦越用越懂你。'],['pic','AI 全身穿搭換你','上傳全身照，換上推薦穿搭看效果。']]},
  {n:'穿搭預算管家',d:'聰明消費，精準規劃',l:[['wallet','記錄服飾支出','每月治裝費一目了然，快超支時提醒你。'],['chart','穿搭 CP 值分析','評估每件衣物的使用價值。'],['bag','預算購衣建議','評估新衣的搭配可能，避免重複購買。']]},
  {n:'生活情境穿搭',d:'應對各種日常需求',l:[['shirt','一衣多穿','用現有衣物組合出不同穿搭。'],['suitcase','行程穿搭包','依旅行或行程規劃每天的穿搭。'],['wash','洗衣穿搭模式','記錄清洗狀態，只推薦現在能穿的衣物。']]}
@@ -782,7 +782,7 @@ function trOpts(id,arr,key){const el=$(id);const r=()=>el.innerHTML=arr.map(([v,
 trOpts('tr-d',DEST,'d');trOpts('tr-t',TT,'t');$('tr-n').addEventListener('input',trip);trip();
 
 /* ---------- 3-step flow ---------- */
-const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭'],['buy','bag','購衣建議','新衣穿在身上、跟衣櫃好不好搭']];
+const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭'],['buy','bag','購衣建議','想買的新衣，跟衣櫃好不好搭']];
 const fl={need:'daily',s:'simple',x:'晴天',photo:null,roll:0};
 const FX={daily:['晴天','下雨','上課','約會'],trip:['海邊','城市','寒冷地區'],buy:['外套','上衣','洋裝']};
 $('needs').innerHTML=NEEDS.map(([k,i,a,b])=>`<button type="button" data-need="${k}">${ic(i)}<b>${a}</b><span>${b}</span></button>`).join('');
@@ -812,7 +812,7 @@ function genSet(){
  }else{
   const nw={外套:['jacket','#26222b','新・皮外套'],上衣:['knit','#efb7b7','新・粉色毛衣'],洋裝:['dress','#b9d0e8','新・水藍洋裝']}[x];
   if(x==='外套')out=nw;else if(x==='上衣')top=nw;else bot=nw;
-  title=`購衣建議・${nw[2].slice(2)}`;desc=`穿在你身上的樣子在左邊。它能跟衣櫃裡 ${3+r%3} 件單品搭配，建議：可買。`;
+  title=`購衣建議・${nw[2].slice(2)}`;desc=`它能跟衣櫃裡 ${3+r%3} 件單品搭配，建議：可買。`;
  }
  const items=(bot[0]==='dress'?[out,bot]:[out,top,bot]).filter(Boolean);
  return {items,title,desc};
