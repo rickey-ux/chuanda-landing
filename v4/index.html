@@ -286,7 +286,7 @@ header{animation:rise .45s both}
 .stepper li.done{background:var(--hot)}
 .flow{min-height:380px;box-shadow:none}
 .flow>div{animation:rise .3s both}
-.needs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.needs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .needs button{background:var(--card);border:1px solid var(--line);padding:22px 18px;text-align:left;display:grid;gap:6px;min-height:160px;transition:transform .12s,box-shadow .12s,background .15s;box-shadow:none}
 .needs button:hover{transform:translate(-3px,-3px);box-shadow:none;background:var(--hot)}
 .needs svg{width:40px;height:40px}
@@ -916,7 +916,7 @@ function trOpts(id,arr,key){const el=$(id);const r=()=>el.innerHTML=arr.map(([v,
 trOpts('tr-d',DEST,'d');trOpts('tr-t',TT,'t');$('tr-n').addEventListener('input',trip);trip();
 
 /* ---------- 3-step flow ---------- */
-const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭']];
+const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭'],['buy','bag','購衣建議','想買的新衣，跟衣櫃好不好搭']];
 const fl={need:'daily',s:'simple',x:'晴天',photo:null,roll:0};
 const FX={daily:['晴天','下雨','上課','約會'],trip:['海邊','城市','寒冷地區'],buy:['外套','上衣','洋裝']};
 $('needs').innerHTML=NEEDS.map(([k,i,a,b])=>`<button type="button" data-need="${k}">${ic(i)}<b>${a}</b><span>${b}</span></button>`).join('');
