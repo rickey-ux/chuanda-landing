@@ -475,7 +475,7 @@ footer a{color:var(--pri)}
     <a class="btn" href="https://style-studio-prw7.onrender.com/?utm_source=landing_v4&utm_medium=website&utm_campaign=final_project">立即體驗</a>
     <a class="btn ghost" href="#how">看看怎麼用</a>
    </div>
-   <ul class="pts"><li>天氣智慧穿搭</li><li>行程穿搭包</li><li>購衣模擬</li></ul>
+   <ul class="pts"><li>天氣智慧穿搭</li><li>行程穿搭包</li><li>購衣建議</li></ul>
   </div>
   <div class="stage">
    <div class="phone-wrap">
@@ -500,7 +500,7 @@ footer a{color:var(--pri)}
   <div class="reveal pains">
    <div><b>日常穿搭</b><p>站在衣櫃前想到快遲到，常穿的還是那幾件。</p><p class="solve">AI 日常穿搭</p></div>
    <div><b>旅遊穿搭</b><p>要出遊了，不知道該帶哪些衣服。</p><p class="solve">AI 旅遊穿搭規劃</p></div>
-   <div><b>購衣選擇</b><p>看到新衣猶豫要不要買，月底才發現治裝費爆表。</p><p class="solve">購衣模擬</p></div>
+   <div><b>購衣選擇</b><p>看到新衣猶豫要不要買，月底才發現治裝費爆表。</p><p class="solve">購衣建議</p></div>
   </div>
   <div class="ctarow"><a class="btn" href="https://style-studio-prw7.onrender.com/?utm_source=landing_v4&utm_medium=website&utm_campaign=final_project">立即體驗</a></div>
  </div>
@@ -512,7 +512,7 @@ footer a{color:var(--pri)}
   <div class="ftabs" role="tablist" aria-label="產品利益" id="btabs">
    <button class="chip" role="tab" id="t-daily" aria-controls="p-daily" aria-selected="true" aria-pressed="true" data-b="daily">AI 日常穿搭</button>
    <button class="chip" role="tab" id="t-trip" aria-controls="p-trip" aria-selected="false" aria-pressed="false" data-b="trip">AI 旅遊穿搭規劃</button>
-   <button class="chip" role="tab" id="t-buy" aria-controls="p-buy" aria-selected="false" aria-pressed="false" data-b="buy">購衣模擬</button>
+   <button class="chip" role="tab" id="t-buy" aria-controls="p-buy" aria-selected="false" aria-pressed="false" data-b="buy">購衣建議</button>
   </div>
 
   <div class="box bpanel" role="tabpanel" id="p-daily" aria-labelledby="t-daily">
@@ -550,7 +550,7 @@ footer a{color:var(--pri)}
   <div class="box bpanel" role="tabpanel" id="p-buy" aria-labelledby="t-buy" hidden>
    <div class="split">
     <div>
-     <h3>購衣模擬</h3>
+     <h3>購衣建議</h3>
      <p class="sub">買之前，先算它能跟衣櫃搭出幾套、每穿一次多少錢。</p>
      <div class="field"><label for="c-b">本月治裝預算 <output id="c-bo"></output></label><input type="range" id="c-b" min="500" max="10000" step="100" value="3000"></div>
      <div class="field"><label for="c-s">本月已花費 <output id="c-so"></output></label><input type="range" id="c-s" min="0" max="10000" step="100" value="1200"></div>
@@ -648,7 +648,7 @@ footer a{color:var(--pri)}
     <label for="j-name">暱稱<input type="text" id="j-name" autocomplete="nickname" placeholder="怎麼稱呼你"></label>
     <label for="j-mail" style="margin-top:12px">Email<input type="email" id="j-mail" autocomplete="email" placeholder="you@example.com" required></label>
     <label for="j-who" style="margin-top:12px">最想先用的功能
-     <select id="j-who"><option>AI 日常穿搭</option><option>AI 旅遊穿搭規劃</option><option>購衣模擬</option><option>AI 全身穿搭換你</option><option>穿搭預算管家</option></select>
+     <select id="j-who"><option>AI 日常穿搭</option><option>AI 旅遊穿搭規劃</option><option>購衣建議</option><option>AI 全身穿搭換你</option><option>穿搭預算管家</option></select>
     </label>
     <p class="err" id="j-err" role="alert"></p>
     <button class="btn" type="submit">免費加入搶先名單</button>
@@ -916,7 +916,7 @@ function trOpts(id,arr,key){const el=$(id);const r=()=>el.innerHTML=arr.map(([v,
 trOpts('tr-d',DEST,'d');trOpts('tr-t',TT,'t');$('tr-n').addEventListener('input',trip);trip();
 
 /* ---------- 3-step flow ---------- */
-const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭'],['buy','bag','購衣模擬','新衣穿在身上、跟衣櫃好不好搭']];
+const NEEDS=[['daily','sun','日常穿搭','今天上課、上班、約會穿什麼'],['trip','suitcase','旅遊穿搭','依行程排好每天的穿搭'],['buy','bag','購衣建議','新衣穿在身上、跟衣櫃好不好搭']];
 const fl={need:'daily',s:'simple',x:'晴天',photo:null,roll:0};
 const FX={daily:['晴天','下雨','上課','約會'],trip:['海邊','城市','寒冷地區'],buy:['外套','上衣','洋裝']};
 $('needs').innerHTML=NEEDS.map(([k,i,a,b])=>`<button type="button" data-need="${k}">${ic(i)}<b>${a}</b><span>${b}</span></button>`).join('');
@@ -946,7 +946,7 @@ function genSet(){
  }else{
   const nw={外套:['jacket','#26222b','新・皮外套'],上衣:['knit','#efb7b7','新・粉色毛衣'],洋裝:['dress','#b9d0e8','新・水藍洋裝']}[x];
   if(x==='外套')out=nw;else if(x==='上衣')top=nw;else bot=nw;
-  title=`購衣模擬・${nw[2].slice(2)}`;desc=`穿在你身上的樣子在左邊。它能跟衣櫃裡 ${3+r%3} 件單品搭配，建議：可買。`;
+  title=`購衣建議・${nw[2].slice(2)}`;desc=`穿在你身上的樣子在左邊。它能跟衣櫃裡 ${3+r%3} 件單品搭配，建議：可買。`;
  }
  const items=(bot[0]==='dress'?[out,bot]:[out,top,bot]).filter(Boolean);
  return {items,title,desc};
