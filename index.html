@@ -500,6 +500,9 @@ footer{background:rgba(255,252,248,.92)}
 .plan p{color:var(--mute)}
 .plan .btn{justify-self:start;margin-top:8px}
 .plan .btn.ghost::after{content:"→"}
+.plan .perks{list-style:none;margin:4px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:8px}
+.plan .perks li{display:flex;gap:10px;align-items:baseline}
+.plan .perks li::before{content:"✓";color:var(--pri);font-weight:700}
 .plan.vip{border:1.5px solid var(--pri);background:#fffcf8}
 .badge{position:absolute;top:18px;right:18px;background:var(--pri);color:#fff;font-size:12px;font-weight:600;letter-spacing:.12em;padding:3px 12px;border-radius:999px}
 .reg{text-align:center;justify-items:center;color:var(--ink)}
@@ -717,13 +720,15 @@ footer{background:rgba(255,252,248,.92)}
     <b>免費會員</b>
     <div class="price">NT$0</div>
     <p>註冊即可開始建立你的數位衣櫃，體驗 AI 穿搭建議。</p>
+    <ul class="perks"><li>建立數位衣櫃</li><li>基本 AI 穿搭建議</li></ul>
     <a class="btn ghost" href="https://style-studio-prw7.onrender.com/?utm_source=landing&utm_medium=website&utm_campaign=final_project">免費註冊</a>
    </div>
    <div class="plan vip">
     <span class="badge">VIP</span>
     <b>VIP 會員</b>
     <div class="price">NT$99<small>／月</small></div>
-    <p>按月訂閱，可隨時在個人帳戶中取消。</p>
+    <p>先免費試用，再按月訂閱，可隨時在個人帳戶中取消。</p>
+    <ul class="perks"><li>AI 個人化穿搭推薦</li><li>一衣多穿搭配推薦</li><li>旅遊穿搭規劃</li><li>預算管理與購物建議</li><li>穿搭 CP 值分析</li></ul>
     <a class="btn" href="https://style-studio-prw7.onrender.com/?utm_source=landing&utm_medium=website&utm_campaign=final_project">升級 VIP</a>
    </div>
   </div>
