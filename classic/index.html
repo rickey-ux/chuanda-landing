@@ -489,7 +489,8 @@ footer{background:rgba(255,252,248,.92)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .badge{position:absolute;top:18px;right:18px;background:var(--pri);color:#fff;font-size:12px;font-weight:600;letter-spacing:.12em;padding:3px 12px;border-radius:999px}
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px;max-width:860px} .plan{position:relative;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;gap:10px;align-content:start;box-shadow:0 4px 20px rgba(44,40,37,.06)} .plan b{font-size:18px} .plan .price{font-family:var(--disp);font-size:46px;font-weight:600;line-height:1.1} .plan .price small{font-family:var(--body);font-size:16px;color:var(--mute);font-weight:400} .plan p{color:var(--mute)} .plan .btn{justify-self:start;margin-top:8px} .plan .btn.ghost::after{content:"→"} .plan .perks{list-style:none;margin:4px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:8px} .plan .perks li{display:flex;gap:10px;align-items:baseline} .plan .perks li::before{content:"✓";color:var(--pri);font-weight:700} .plan.vip{border:1.5px solid var(--pri);background:#fffcf8}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px;max-width:860px} .plan{position:relative;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;gap:10px;align-content:start;box-shadow:0 4px 20px rgba(44,40,37,.06)} .plan b{font-size:18px} .plan .price{font-family:var(--disp);font-size:46px;font-weight:600;line-height:1.1} .plan .price small{font-family:var(--body);font-size:16px;color:var(--mute);font-weight:400} .plan p{color:var(--mute)} .plan .btn{justify-self:start;margin-top:8px} .plan .btn.ghost::after{content:"→"} .plan .perks{list-style:none;margin:4px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:8px} .plan .perks li{display:flex;gap:10px;align-items:baseline} .plan .perks li::before{content:"✓";color:var(--pri);font-weight:700} .plan .trial{justify-self:start;background:var(--plight,#EDE4D8);color:var(--pdark,#8A7055);font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;margin:0}
+.plan.vip{border:1.5px solid var(--pri);background:#fffcf8}
 @media(max-width:760px){.plans{grid-template-columns:1fr}}
 </style>
 
@@ -684,7 +685,8 @@ footer{background:rgba(255,252,248,.92)}
     <span class="badge">VIP</span>
     <b>VIP 會員</b>
     <div class="price">NT$99<small>／月</small></div>
-    <p>先免費試用，再按月訂閱，可隨時在個人帳戶中取消。</p>
+    <p class="trial">免費試用 7 天</p>
+    <p>試用期結束後按月訂閱，可隨時在個人帳戶中取消。</p>
     <ul class="perks"><li>AI 個人化穿搭推薦</li><li>一衣多穿搭配推薦</li><li>旅遊穿搭套組</li><li>預算管理及購物建議</li><li>穿搭 CP 值分析</li></ul>
     <a class="btn" href="https://style-studio-prw7.onrender.com/?utm_source=landing_classic&utm_medium=website&utm_campaign=final_project">升級 VIP</a>
    </div>
